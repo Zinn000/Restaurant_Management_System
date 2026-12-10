@@ -14,12 +14,20 @@ This is a Python-based Restaurant Management System developed for the B100 asses
 - Validate user input and handle errors.
 
 #Project Files
+ 
  main.py: Runs the main program and displays the interactive menu.
+ 
  menu_item.py: Defines the MenuItem class.
+ 
  menu.py: Defines the Menu class.
+ 
  order.py: Defines the Order class.
+ 
  restaurant.py: Defines the Restaurant class.
+ 
  orders.csv: Stores order information.
+
+ 
 
 #Technologies Used
 
